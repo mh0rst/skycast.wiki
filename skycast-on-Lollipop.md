@@ -9,7 +9,7 @@ I have compiled a version of Xposed 3.0 alpha 4 with native method hooking enabl
 
 ## Lollipop 5.0 on ARMv7+
 1. **Make a backup with a custom recovery!**
-2. Download xposed-sdk21-arm-20150501.zip from: http://www53.zippyshare.com/v/o6jZDvFi/file.html
+2. Download xposed-sdk21-arm-20150501.zip from: http://www.mediafire.com/download/ee365fobly1twfo/xposed-sdk21-arm-20150501.zip
 3. Flash it with a custom recovery.
 4. Install the Xposed installer APK from http://forum.xda-developers.com/showthread.php?t=3034811 (if you haven't already)
 
@@ -23,7 +23,7 @@ I currently do not have time to troubleshoot individual problems. If you encount
 Thanks to rovo89, the developer of Xposed. If you like Xposed, consider donating to him for this great project: http://repo.xposed.info/donate
 
 ## Version history of modified Xposed framework
-- [Xposed 3.0 alpha 4 for Lollipop 5.0 on ARMv7+](http://www53.zippyshare.com/v/o6jZDvFi/file.html)  
+- [Xposed 3.0 alpha 4 for Lollipop 5.0 on ARMv7+](http://www.mediafire.com/download/ee365fobly1twfo/xposed-sdk21-arm-20150501.zip)  
   ```SHA1: 24a47ce8a383fed50de26d27641a7b8d58b1b06e```
-- [Xposed 3.0 alpha 2 for Lollipop 5.0 on ARMv7+](http://www19.zippyshare.com/v/WgsBBQSS/file.html)  
+- [Xposed 3.0 alpha 2 for Lollipop 5.0 on ARMv7+](http://www.mediafire.com/download/nqt305unfk7r836/xposed-arm-20150406.zip)  
   ```SHA1: 2af3769d7130e8ca28dfb45a9200bf98fef62e7b```
