@@ -26,7 +26,7 @@ Sorry, no support yet! If you try to flash the zip file from above you WILL put 
 I currently do not have time to troubleshoot individual problems. If you encounter problems, uninstall the modified Xposed 3.0 alpha 4 by flashing xposed-sdk21-arm-20150430.zip from http://forum.xda-developers.com/showthread.php?t=3034811 (for LP 5.0) or xposed-sdk22-arm-20150514.zip from http://forum.xda-developers.com/xposed/super-alpha-posted-permission-xposed-t3072979 (for LP 5.1), if that doesn't help, restore from your backup.
 
 ## Credits
-Thanks to rovo89, the developer of Xposed. If you like Xposed, consider donating to him for this great project: http://repo.xposed.info/donate
+Thanks to rovo89, the developer of Xposed. If you like Xposed, consider donating to him for this great project: http://repo.xposed.info/donate 
 Thanks to romracer and C3C076 for the adjustments to make Xposed work on Lollipop 5.1.
 
 ## Version history of modified Xposed framework
