@@ -1,11 +1,11 @@
 # Lollipop support
-The skycast module itself does not need any adjustments to work on Lollipop, however, Xposed 3.0 alpha 4 does not support hooking of native methods (current version as of 15.05.2015), which is required to disable the skull screen.
+The skycast module itself does not need any adjustments to work on Lollipop, however, Xposed 3.0 alpha 4 does not support hooking of native methods (current version as of 21.06.2015), which is required to disable the skull screen.
 
 I have compiled a version of Xposed 3.0 alpha 4 with native method hooking enabled, please follow the instructions below for installation.
 
 ## Disclaimer and warnings
 - This version is experimental like the original Xposed alpha versions. All warnings for the original versions also apply to this one! You may experience app crashes or bootloops!
-- Samsung based ROMs are not supported!
+- Samsung TouchWiz based ROMs may be supported by the latest Xposed version (V4) from arter97, it already contains support for native method hooking: http://forum.xda-developers.com/xposed/unofficial-xposed-samsung-lollipop-t3113463
 
 ## Lollipop 5.0 on ARMv7+
 1. **Make a backup with a custom recovery!**
