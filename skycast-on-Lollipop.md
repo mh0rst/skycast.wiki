@@ -7,17 +7,17 @@ Please follow the instructions below for installation.
 
 ## Lollipop 5.0 on ARMv7+/ARM64/x86
 1. **Make a backup with a custom recovery!**
-2. Download xposed-v65-sdk21-arm.zip from: http://forum.xda-developers.com/showthread.php?t=3034811
+2. Download xposed-vXX-sdk21-arm.zip from: http://forum.xda-developers.com/showthread.php?t=3034811
 3. Flash it with a custom recovery.
 4. Install the Xposed installer (XposedInstaller_3.0_alpha4.apk) from http://forum.xda-developers.com/showthread.php?t=3034811 (if you haven't already)
 
 ## Lollipop 5.0 on Samsung TouchWiz based roms
 1. **Make a backup with a custom recovery!**
-2. Follow the instructions on http://forum.xda-developers.com/xposed/unofficial-xposed-samsung-lollipop-t3113463 to install the modified Xposed version by arter97. It is important that you use version V4 or later (xposed-sdk21-arm-20150430-arter97-V4)!
+2. Follow the instructions on http://forum.xda-developers.com/xposed/unofficial-xposed-samsung-lollipop-t3113463 to install the modified Xposed version by arter97. It is important that you use version V4 or later (xposed-v65-sdk21-arm-arter97-V5)!
 
 ## Lollipop 5.1 on ARMv7+/ARM64/x86
 1. **Make a backup with a custom recovery!**
-2. Download xposed-v65-sdk22-(arm/arm64/x86)-by-romracer-20150629.zip from: http://forum.xda-developers.com/xposed/super-alpha-posted-permission-xposed-t3072979
+2. Download xposed-vXX-sdk22-(arm/arm64/x86)-by-romracer-201XXXXX.zip from: http://forum.xda-developers.com/xposed/super-alpha-posted-permission-xposed-t3072979
 3. Flash it with a custom recovery.
 4. Install the Xposed installer (XposedInstaller_3.0_alpha4.apk) from http://forum.xda-developers.com/showthread.php?t=3034811 (if you haven't already)
 
