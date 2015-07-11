@@ -7,7 +7,7 @@ Please follow the instructions below for installation.
 
 ## Lollipop 5.0 on ARMv7+/ARM64/x86
 1. **Make a backup with a custom recovery!**
-2. Download xposed-vXX-sdk21-arm.zip from: http://forum.xda-developers.com/showthread.php?t=3034811
+2. Download xposed-vXX-sdk21-(arm/arm64/x86).zip from: http://forum.xda-developers.com/showthread.php?t=3034811
 3. Flash it with a custom recovery.
 4. Install the Xposed installer (XposedInstaller_3.0_alpha4.apk) from http://forum.xda-developers.com/showthread.php?t=3034811 (if you haven't already)
 
